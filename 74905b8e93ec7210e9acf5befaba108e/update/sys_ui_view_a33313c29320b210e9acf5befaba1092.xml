@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="INSERT_OR_UPDATE">
+        <group/>
+        <hidden>false</hidden>
+        <name>trainingravi</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-14 10:03:19</sys_created_on>
+        <sys_id>a33313c29320b210e9acf5befaba1092</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>TrainingRavi</sys_name>
+        <sys_package display_value="TrainingRavi" source="x_1834565_traini_6">74905b8e93ec7210e9acf5befaba108e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TrainingRavi">74905b8e93ec7210e9acf5befaba108e</sys_scope>
+        <sys_update_name>sys_ui_view_a33313c29320b210e9acf5befaba1092</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-14 10:03:19</sys_updated_on>
+        <title>TrainingRavi</title>
+        <user/>
+    </sys_ui_view>
+</record_update>

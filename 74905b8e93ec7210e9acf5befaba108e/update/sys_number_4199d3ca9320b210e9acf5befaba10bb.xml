@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_1834565_traini_6_deliveryravi">x_1834565_traini_6_deliveryravi</category>
+        <maximum_digits>7</maximum_digits>
+        <number>0</number>
+        <prefix>DELL</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-14 10:30:59</sys_created_on>
+        <sys_id>4199d3ca9320b210e9acf5befaba10bb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>DELL</sys_name>
+        <sys_package display_value="TrainingRavi" source="x_1834565_traini_6">74905b8e93ec7210e9acf5befaba108e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TrainingRavi">74905b8e93ec7210e9acf5befaba108e</sys_scope>
+        <sys_update_name>sys_number_4199d3ca9320b210e9acf5befaba10bb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-14 10:30:59</sys_updated_on>
+    </sys_number>
+</record_update>

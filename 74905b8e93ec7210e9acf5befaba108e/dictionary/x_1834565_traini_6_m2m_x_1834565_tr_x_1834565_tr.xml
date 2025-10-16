@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="9a9494d69364b210e9acf5befaba107b" label="x_1834565_traini_6_m2m_Students_DeliveryRavis" max_length="40" name="x_1834565_traini_6_m2m_x_1834565_tr_x_1834565_tr" type="collection">
+        <element attributes="encode_utf8=false" label="Students" max_length="32" name="x_1834565_traini_6_students" reference="x_1834565_traini_6_students" type="reference"/>
+        <element attributes="encode_utf8=false" label="DeliveryRavis" max_length="32" name="x_1834565_traini_6_deliveryravi" reference="x_1834565_traini_6_deliveryravi" type="reference"/>
+        <index name="index">
+            <element name="x_1834565_traini_6_students"/>
+        </index>
+    </element>
+</database>

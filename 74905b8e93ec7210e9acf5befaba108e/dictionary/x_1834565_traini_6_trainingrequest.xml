@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="db727c5e93e4b210e9acf5befaba1046" extends="task" label="TrainingRequest" max_length="40" name="x_1834565_traini_6_trainingrequest" type="collection">
+        <element label="Actual Start" mandatory="true" max_length="40" name="actual_start" type="string"/>
+        <element label="Actual End" mandatory="true" max_length="40" name="actual_end" type="string"/>
+        <element label="Active" max_length="40" name="activ0" type="string"/>
+        <element label="Start" max_length="40" name="start" type="string"/>
+        <element label="Number" max_length="40" name="numbe0" type="string"/>
+        <element label="Assigned To" max_length="40" name="assigned_t0" type="string"/>
+        <element label="Priority" max_length="40" name="priorit0" type="string"/>
+    </element>
+</database>

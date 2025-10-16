@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="dde053ce93ec7210e9acf5befaba1011" label="CapabilityRavi" max_length="40" name="x_1834565_traini_6_capabilityravi" type="collection">
+        <element choice="1" label="Type" max_length="40" name="type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Full Stack" sequence="1" value="full_stack"/>
+                <element inactive_on_update="false" label="COTS" sequence="0" value="cots"/>
+                <element inactive_on_update="false" label="Full-Stack" sequence="0" value="Full-Stack"/>
+            </choice>
+        </element>
+        <element label="Name" max_length="40" name="name" type="string"/>
+    </element>
+</database>

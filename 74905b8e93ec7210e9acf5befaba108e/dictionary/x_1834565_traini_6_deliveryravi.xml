@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3099d3ca9320b210e9acf5befaba1041" label="DeliveryRavi" max_length="40" name="x_1834565_traini_6_deliveryravi" type="collection">
+        <element display="true" label="Capability" max_length="32" name="capability" reference="x_1834565_traini_6_capabilityravi" type="reference"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Assign Trainer" max_length="32" name="assign_trainer" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="assign_trainer"/>
+        </index>
+        <index name="index2">
+            <element name="capability"/>
+        </index>
+    </element>
+</database>

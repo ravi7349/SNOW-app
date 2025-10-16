@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_m2m">
+    <sys_m2m action="INSERT_OR_UPDATE">
+        <from_table>x_1834565_traini_6_students</from_table>
+        <m2m_from_field>x_1834565_traini_6_students</m2m_from_field>
+        <m2m_from_label>DeliveryRavis</m2m_from_label>
+        <m2m_table>x_1834565_traini_6_m2m_x_1834565_tr_x_1834565_tr</m2m_table>
+        <m2m_to_field>x_1834565_traini_6_deliveryravi</m2m_to_field>
+        <m2m_to_label>Students</m2m_to_label>
+        <sys_class_name>sys_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-14 14:48:51</sys_created_on>
+        <sys_id>1244dc969364b210e9acf5befaba10d1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1834565_traini_6_m2m_x_1834565_tr_x_1834565_tr</sys_name>
+        <sys_package display_value="TrainingRavi" source="x_1834565_traini_6">74905b8e93ec7210e9acf5befaba108e</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TrainingRavi">74905b8e93ec7210e9acf5befaba108e</sys_scope>
+        <sys_update_name>sys_m2m_1244dc969364b210e9acf5befaba10d1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-14 14:48:51</sys_updated_on>
+        <to_table>x_1834565_traini_6_deliveryravi</to_table>
+    </sys_m2m>
+</record_update>
